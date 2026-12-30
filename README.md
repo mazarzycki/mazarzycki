@@ -6,23 +6,15 @@ Before moving into engineering, I spent more than a decade in international busi
 
 ---
 
-## 🔨 Current project — Linux Networking Homelab
+## 🔨 Current focus — Applied AI & RAG
 
-I'm using an Ubuntu Server thin client to build and troubleshoot virtual networks from the ground up. The exercises cover **TCP/IP, subnetting, routing, DNS, DHCP, VLANs, firewalls and traffic analysis** using Linux namespaces, virtual Ethernet pairs, bridges, `tcpdump` and `tc`.
+I'm expanding my Python and DevOps expertise into **AI engineering**, with a particular focus on Retrieval-Augmented Generation (RAG), AI agents, Model Context Protocol (MCP), and context engineering.
 
-The goal is to understand what happens to packets, how network isolation works and how to diagnose failures—before automating any of it. I'll also use Python to inspect and validate network state as I progress.
+My goal is to build reliable, secure and production-ready AI systems that integrate with existing applications, APIs and data sources, with particular attention to evaluations, observability and security.
 
-*Status: lab guide and exercises prepared; hands-on implementation is the current focus.*
+I'm also exploring **AI-assisted software development** through practical projects, including [Murcia 3D](https://mazarzycki.github.io/murcia3d/), an experimental browser-based 3D game set in Murcia, Spain.
 
----
-
-## ⏭️ Next project — Mini NaaS (Network Automation with Python)
-
-Once the networking fundamentals are in place, I'll use the same homelab to build a small **Network-as-a-Service (NaaS) prototype**: an API for provisioning, modifying and deleting virtual network connections.
-
-The planned platform combines **FastAPI**, **PostgreSQL** for desired state and operation history, **Redis Streams** for background jobs, and a privileged worker that applies and verifies Linux networking changes. Its design explores idempotent requests, asynchronous provisioning, failure recovery, reconciliation and auditability.
-
-*Status: architecture and implementation plan prepared; development follows the foundational labs. This will be a learning prototype, not a production carrier network.*
+*Status: actively learning, experimenting and developing practical AI-powered applications.*
 
 ---
 
