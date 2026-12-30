@@ -1,54 +1,67 @@
 # Hi, I'm Marek 👋
 
-**Python backend engineer** building APIs and automation with FastAPI, PostgreSQL, Docker and Linux. I'm currently studying networking through a hands-on Ubuntu Server homelab, with a Python-based Network-as-a-Service prototype planned as the next step.
+I'm a **Senior Python & DevOps Engineer** with a background in financial services, cloud infrastructure and backend development. I build APIs, automation and data-driven applications, with a growing focus on **Applied AI and Retrieval-Augmented Generation (RAG)**.
 
-Before moving into engineering, I spent more than a decade in international business development and financial risk intelligence, including roles at the Polish Embassy in Brazil and Refinitiv / World-Check. That background still shapes how I work: I care about systems that are reliable, auditable and useful under real-world constraints, and I'm comfortable in enterprise and compliance-heavy environments.
+Before moving into software engineering, I worked in international business development and financial risk intelligence, including roles at the Polish Embassy in Brazil and Refinitiv / World-Check.
 
----
-
-## 🔨 Current focus — Applied AI & RAG
-
-I'm expanding my Python and DevOps expertise into **AI engineering**, with a particular focus on Retrieval-Augmented Generation (RAG), AI agents, Model Context Protocol (MCP), and context engineering.
-
-My goal is to build reliable, secure and production-ready AI systems that integrate with existing applications, APIs and data sources, with particular attention to evaluations, observability and security.
-
-I'm also exploring **AI-assisted software development** through practical projects, including [Murcia 3D](https://mazarzycki.github.io/murcia3d/), an experimental browser-based 3D game set in Murcia, Spain.
-
-*Status: actively learning, experimenting and developing practical AI-powered applications.*
+This combination of technical and business experience shapes my approach to engineering: building systems that are reliable, secure, auditable and useful under real-world constraints.
 
 ---
 
-## 🚀 What I'm focused on
+## 🧠 Current focus — Applied AI Engineering
 
-- **Python APIs and automation:** FastAPI, Pydantic, background processing, clear API contracts and reliable workflows
-- **Networking fundamentals:** TCP/IP, subnetting, DNS, DHCP, routing, VLANs and how Linux implements virtual networks
-- **Stateful systems:** PostgreSQL, SQLAlchemy, Alembic, Redis, idempotency and desired-versus-observed state
-- **Linux and containers:** network namespaces, Docker, Compose, debugging, health checks and operational safety
-- **Engineering quality:** pytest, CI, observability, threat modelling and auditable changes
+I'm expanding my engineering expertise into building AI-powered applications and integrating large language models with existing software systems.
+
+My current areas of study and experimentation include:
+
+- **Retrieval-Augmented Generation (RAG)** — document ingestion, embeddings, vector search and knowledge retrieval.
+- **Agentic AI** — tool calling, agent workflows, orchestration and memory.
+- **Model Context Protocol (MCP)** — connecting AI models to external tools, APIs and data sources.
+- **Context engineering** — managing information and context supplied to AI models.
+- **Production AI engineering** — evaluations, observability, guardrails, security and human-in-the-loop workflows.
+- **AI-assisted software development** — integrating coding agents into the software development lifecycle.
+
+My goal is to combine traditional software engineering with AI capabilities to build reliable, production-ready applications, particularly for enterprise and regulated environments.
 
 ---
 
-## 🌐 Live projects
+## 🚀 Projects
 
 ### [CifraGuard](https://cifraguard.com/)
-A privacy-focused service for sending sensitive files securely. It explores encryption-aware design and privacy-first architecture while keeping the experience simple.
+
+A privacy-focused service for securely sharing sensitive files, exploring client-side encryption, data protection and privacy-first architecture.
 
 ### [FootyPin](https://footypin.com/)
-A map-based tool for finding football stadiums nearby and planning football trips. It explores geospatial data, location-aware interfaces and incremental platform growth, with the goal of deep coverage across leagues and countries.
+
+A map-based platform for discovering football stadiums and planning football trips. It combines geospatial data, location-aware interfaces and my passion for football culture.
 
 ### [City Weather Lab](https://cityweatherlab.com/)
-A lightweight weather analytics tool that tracks conditions across selected cities. It explores API integration, backend data collection and simple visualization on minimal cloud infrastructure.
+
+A lightweight weather analytics platform exploring API integration, automated data collection, visualisation and resource-efficient cloud infrastructure.
+
+### [Murcia 3D](https://mazarzycki.github.io/murcia3d/)
+
+An experimental browser-based 3D game set in Murcia, Spain, developed using AI-assisted software engineering. The project explores how AI coding agents can support rapid prototyping and development beyond my traditional backend engineering domain.
 
 ---
 
-## 🧩 Tech stack
+## 🧩 Technical skills
 
-- **Backend:** Python · FastAPI · Pydantic · SQLAlchemy · Alembic · pytest
-- **Data:** PostgreSQL · Redis · SQL
-- **Infrastructure:** Docker · Docker Compose · Nginx · Linux · Bash · GitHub Actions
-- **Cloud:** Azure · Bicep
-- **Networking (current labs):** `iproute2` · network namespaces · veth · bridges · VLANs · `tcpdump` · `tc`
-- **Also:** JavaScript · PowerShell · HTML/CSS
+- **Backend engineering:** Python · FastAPI · Flask · Pydantic · SQLAlchemy · Alembic
+- **Data:** PostgreSQL · SQL · Redis · PySpark · Databricks
+- **Cloud:** Microsoft Azure · Bicep
+- **DevOps:** Docker · Docker Compose · Linux · Nginx · GitHub Actions · Azure DevOps
+- **Engineering quality:** pytest · OpenTelemetry · CI/CD · Security · Observability
+- **Other technologies:** Bash · PowerShell · JavaScript · HTML/CSS
+- **Currently exploring:** LLM APIs · RAG · AI Agents · MCP · Vector Databases · AI Evaluations
+
+---
+
+## 🧪 Homelab & continuous learning
+
+I maintain a Linux-based homelab where I experiment with containerised applications, networking, infrastructure automation and AI services.
+
+I believe in combining theoretical knowledge with practical implementation, understanding architectural trade-offs and learning through experimentation.
 
 ---
 
