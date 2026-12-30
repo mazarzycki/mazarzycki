@@ -15,7 +15,8 @@ I'm expanding my engineering expertise into building AI-powered applications and
 My current areas of study and experimentation include:
 
 - **Retrieval-Augmented Generation (RAG)** — document ingestion, embeddings, vector search and knowledge retrieval.
-- **Agentic AI** — tool calling, agent workflows, orchestration and memory.
+- **AI engineering (currently exploring):** LLM APIs · LangChain · LangGraph · RAG · AI Agents · MCP · Vector Databases · Context Engineering · AI Evaluations
+- **Agentic AI** — tool calling, agent orchestration, stateful workflows and memory using frameworks such as LangChain and LangGraph.
 - **Model Context Protocol (MCP)** — connecting AI models to external tools, APIs and data sources.
 - **Context engineering** — managing information and context supplied to AI models.
 - **Production AI engineering** — evaluations, observability, guardrails, security and human-in-the-loop workflows.
